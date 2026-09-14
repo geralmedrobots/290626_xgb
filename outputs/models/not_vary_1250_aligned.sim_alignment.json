@@ -1,0 +1,29 @@
+{
+  "band_gains": [
+    2.0709216594696045,
+    1.264007329940796,
+    1.0
+  ],
+  "use_sim_alignment": true,
+  "calibration_skin_dir": "skin_img",
+  "calibration_sample": "test1_2",
+  "sim_log_ratio_median": [
+    -0.17341580199137618,
+    -0.05624818969827627
+  ],
+  "real_log_ratio_median": [
+    0.5545779939054655,
+    0.17803889500195375
+  ],
+  "offset": [
+    0.7279937958968417,
+    0.23428708470023002
+  ],
+  "input_dirs": [
+    "outputs\\simulations\\not_vary_only",
+    "outputs\\simulations\\not_vary_only_500",
+    "outputs\\simulations\\not_vary_only_250",
+    "outputs\\simulations\\not_vary_only_1000"
+  ],
+  "n_train_samples": 1850
+}

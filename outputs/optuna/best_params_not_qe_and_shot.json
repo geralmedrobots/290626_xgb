@@ -1,0 +1,23 @@
+{
+  "best_mae": 0.08406354635953903,
+  "best_params": {
+    "n_estimators": 1102,
+    "learning_rate": 0.00764514784964445,
+    "max_depth": 3,
+    "min_child_weight": 3.342611509266695,
+    "subsample": 0.8608572020306634,
+    "colsample_bytree": 0.9948542689550214,
+    "reg_alpha": 3.0052726120012443e-06,
+    "reg_lambda": 0.0006331320486194086
+  },
+  "best_trial_number": 202,
+  "n_trials_total": 203,
+  "n_samples": 1850,
+  "n_features": 3,
+  "source_folders": [
+    "outputs\\simulations\\not_vary_only",
+    "outputs\\simulations\\not_vary_only_1000",
+    "outputs\\simulations\\not_vary_only_250",
+    "outputs\\simulations\\not_vary_only_500"
+  ]
+}

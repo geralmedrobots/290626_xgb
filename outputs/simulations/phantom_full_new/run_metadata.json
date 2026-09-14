@@ -1,0 +1,27 @@
+{
+  "mode": "phantom",
+  "wavelengths_nm": [
+    660.0,
+    730.0,
+    850.0
+  ],
+  "wavelength_count": 3,
+  "response_enabled": true,
+  "use_qe": true,
+  "band_centers_nm": [
+    660.0,
+    730.0,
+    850.0
+  ],
+  "band_sigma_nm": 14.0,
+  "exposure_scale": 1.0,
+  "global_gain": 1.0,
+  "band_gains": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "output_channels": 3,
+  "n_samples_requested": 1000,
+  "nphoton": 1000000.0
+}
